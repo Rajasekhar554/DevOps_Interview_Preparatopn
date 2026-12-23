@@ -13,7 +13,7 @@ Waterfall VS Agile VS DevOps
 Waterfall delivers in one big relase ,so feedback comes too late. Agile builds in small sprints , but deployment stayed slow. DevOps automates delivery,
 so those changes reach production fast. Agile and DevOps work together.
 
-Is DevOps a toll, a role or a culture ??
+Is DevOps a tool, a role or a culture ??
 
 DevOps is a culture and set and practices: shared ownership, automation, continuous feedback and improvement. Tools like Jenkins , Docker and k8's helps to apply it
 and the DevOps engineer role builds the platforms and that makes it easy.
