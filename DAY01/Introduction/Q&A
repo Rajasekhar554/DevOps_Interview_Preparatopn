@@ -1,5 +1,19 @@
 What is DevOps ??
 
-DevOps is a culture and set of practices that brings development and operations together, with shared ownership and automation, so we can deliver the software more faster and 
-more reliable
+DevOps is a culture and set of practices that brings development and operations together, with shared ownership and automation, so we can deliver the software more faster 
+and more reliable
 
+Life before DevOps: What problem did it actually solve ??
+
+Befor DevOps, releases were big,slow,manual and risky: months of changes deployed by hand, failures that were hard to trace, and teams blaming each other.
+DevOps made releases small,automated and frequent, so problems were caught early and fixed in minutes.
+
+Waterfall VS Agile VS DevOps
+
+Waterfall delivers in one big relase ,so feedback comes too late. Agile builds in small sprints , but deployment stayed slow. DevOps automates delivery,
+so those changes reach production fast. Agile and DevOps work together.
+
+Is DevOps a toll, a role or a culture ??
+
+DevOps is a culture and set and practices: shared ownership, automation, continuous feedback and improvement. Tools like Jenkins , Docker and k8's helps to apply it
+and the DevOps engineer role builds the platforms and that makes it easy.
