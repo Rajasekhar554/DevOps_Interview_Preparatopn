@@ -1,1 +1,4 @@
+Walk me through DevOps life cycle
 
+The lifecycle has 8 stages: plan, code, build, test, release, deploy, operate and monitor. For example a last 10 transactions, feature is planned in jira, coded in a branch,
+build and tested by the pipeline, released and deployed, and then operated and monitored, and monitoring feedback into the next plan.
